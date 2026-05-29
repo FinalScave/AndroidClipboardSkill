@@ -1,0 +1,3 @@
+display_name: Android Clipboard
+short_description: Set Android device clipboard text through ADB.
+default_prompt: Copy this text to my connected Android device clipboard.
